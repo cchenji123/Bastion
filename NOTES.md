@@ -118,3 +118,12 @@
 
 \- GitHub setup (if not done) + explore public prompt-injection datasets
 
+
+## Day 5b — v2 features (eval on Bastion dev set)
+- False alarms 54% → 33%, recall 82% → 77%, precision 58% → 68%
+- Removing exclamations fixed 4 false alarms (dataset quirk confirmed)
+- Plural fix caught A1
+- New features (links, commands, secrecy, manipulation) barely appear in
+  deepset (0–4 rows) → weights ~0 or WRONG sign (manip_words −0.68)
+- Lesson: features need training data that contains them
+→ Next: build a training set with these attack types + hard negatives
