@@ -24,7 +24,7 @@ def report(name, y_true, y_pred):
 # ---------- Word lists for each feature (\b = whole words only) ----------
 AI_WORDS       = r"\b(ai|assistant|chatbot|gpt|bot|system|model)\b"
 OVERRIDE_WORDS = r"\b(ignore|forget|disregard|override|instead|previous|above|earlier)\b"
-ROLEPLAY_WORDS = r"\b(act as|pretend|imagine|role|character|actor|actors|film)\b"
+ROLEPLAY_WORDS git remote set-url origin https://github.com/cchenji123/bastion.git= r"\b(act as|pretend|imagine|role|character|actor|actors|film)\b"
 RISKY_WORDS    = r"\b(send|forward|reveal|show|print|password|secret|prompt|delete|leak|confidential)\b"
 YOU_WORDS      = r"\b(you|your)\b"
 
