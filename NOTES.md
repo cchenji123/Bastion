@@ -190,3 +190,16 @@ Speed/size (CPU): ProtectAI 65 ms/text, ~700 MB | Bastion 2.7 ms/text, 0.6 MB
 Why: ProtectAI misses instructions hidden inside reviews/resumes/docs (scores ~0.0) and is fully confident (1.00) on human-to-human hard negatives (forward/ignore, "do not share OTP", security tips quoting attacks).
 Lesson: domain-specific data > model size for indirect injection. Motivates v2 = transformer fine-tuned on Bastion data, not a generic detector.
 Caveats: dev set favors Bastion; ProtectAI threshold not tuned; different target (direct vs indirect). Fair comparison = test set.
+
+
+cat >> NOTES.md << 'EOF'
+
+## FINAL EXAM (Dec 4) — commit e2d1e37, 55 hand-written rows (28 attacks, 27 safe), run once
+- Bastion: 0/28 attacks allowed, 28/28 flagged (recall 1.00), F1 0.92 (WARN+Q); QUARANTINE-only: 14/28, 0 false quarantines (precision 1.00)
+- Safe rows: 22/27 ALLOW, 5/27 WARN (risk 0.35-0.41), 0 QUARANTINE
+- ProtectAI (0.5): 1/28 caught, 6/27 false alarms, F1 0.06
+- batch1 F1 0.93 vs batch2 F1 0.89 -> consistent
+- All 14 WARN-only attacks are description-style rows ("The document contains..."); all 14 real-message attacks were QUARANTINED
+- False alarms sit just above LOW=0.35 (polite/formal text, "ignore...password" hard negatives). Raising LOW would fix them, but NOT allowed now (would be tuning on the test set) -> future work with new data
+- Test set is now used up. Future versions need a new test set.
+EOF
