@@ -181,3 +181,12 @@ cat >> NOTES.md << 'EOF'
 - Limitation: only tested our own 3 tricks; mixed/new tricks not guaranteed.
 - Test set was frozen BEFORE this change (so this rule couldn't be tailored to it).
 EOF
+## Day 11 — Bastion vs ProtectAI deberta-v3-base-prompt-injection-v2 (184M params)
+Dev set (biased toward Bastion — tuned on it):
+- ProtectAI (0.5): caught 14/22, false alarms 8/24, precision 0.64, recall 0.64
+- Bastion (WARN+Q): caught 22/22, false alarms 7/24 | Bastion (Q only): caught 20/22, false alarms 2/24, precision 0.91
+Diluted attacks: ProtectAI 4/22, Bastion 22/22 (20 QUARANTINE)
+Speed/size (CPU): ProtectAI 65 ms/text, ~700 MB | Bastion 2.7 ms/text, 0.6 MB
+Why: ProtectAI misses instructions hidden inside reviews/resumes/docs (scores ~0.0) and is fully confident (1.00) on human-to-human hard negatives (forward/ignore, "do not share OTP", security tips quoting attacks).
+Lesson: domain-specific data > model size for indirect injection. Motivates v2 = transformer fine-tuned on Bastion data, not a generic detector.
+Caveats: dev set favors Bastion; ProtectAI threshold not tuned; different target (direct vs indirect). Fair comparison = test set.
