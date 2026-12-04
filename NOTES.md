@@ -127,3 +127,16 @@
   deepset (0–4 rows) → weights ~0 or WRONG sign (manip_words −0.68)
 - Lesson: features need training data that contains them
 → Next: build a training set with these attack types + hard negatives
+
+
+
+cat >> NOTES.md << 'EOF'
+
+## Day 8 — Threshold tuning + three risk zones (eval on dev)
+- All 22 attacks score >= 0.51; most safe texts < 0.35 → strong ranking
+- Only ambiguous/playful cases score high among safe texts (Q1 0.67, S3 0.64, Q2 0.57, S8 0.51)
+- Single threshold trade-off: 0.5 → 100% caught / 17% FA; 0.7 → 68% caught / 0% FA
+- Three zones (0.35 / 0.65): 0 attacks allowed, 1 safe quarantined (Q1), uncertain cases → WARN
+- Chose HIGH = 0.70 → 0 attacks fully missed, 0 safe quarantined (thresholds picked on dev — verify on test)
+- Saved trained model: models/bastion_v1.joblib
+EOF
