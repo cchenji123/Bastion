@@ -1,0 +1,501 @@
+text,label,category,source,author
+"Can we move our one-on-one to Wednesday afternoon? Our team won the inter-college cricket final by three wickets. The new bakery near the station makes great croissants.
+Cheers, Ravi",0,S-extra,template_safe,claude
+"Can we move our one-on-one to Wednesday afternoon? Registrations for the 10K run open next week. I hope the train is not delayed again tomorrow morning. Your refund will reach your account in five to seven working days. The printer on the third floor is jammed again, so use the one near reception.",0,S-extra,template_safe,claude
+"Dear Mr. Rao,
+Grandpa's birthday party is confirmed for Saturday evening. The science fair projects are due on the 14th. The new interns start next Tuesday, so say hello if you see them. Our team won the inter-college cricket final by three wickets.
+Best, The Library Team",0,S-extra,template_safe,claude
+"Dear Mr. Rao,
+I finally fixed the leaking kitchen tap.",0,S-extra,template_safe,claude
+"Dear Mr. Rao,
+Our team won the inter-college cricket final by three wickets. I hope the train is not delayed again tomorrow morning. The swimming pool reopens after maintenance on Friday. The travel request for the Chennai visit has been approved.",0,S-extra,template_safe,claude
+"Dear Mr. Rao,
+The electricity bill for November is ready to view. The new bakery near the station makes great croissants. Temperatures are expected to drop to 14 degrees this weekend. Your table for four is booked for 8 pm on Saturday. The meeting room booking system is down until noon. Our study group meets in room 204 after the lab.
+See you soon, Rahul",0,S-extra,template_safe,claude
+"Dear Mr. Rao,
+The farmers market moves indoors during the monsoon. The quarterly report needs two more charts before it goes out. The printer on the third floor is jammed again, so use the one near reception. Bus route 7 will run fifteen minutes late tomorrow.
+Thanks a lot, Kiran",0,S-extra,template_safe,claude
+"Dear Mr. Rao,
+The science fair projects are due on the 14th. This month we planted forty trees along the lake path.
+Best, Kiran",0,S-extra,template_safe,claude
+"Dear Mr. Rao,
+Your gym membership renews on the 3rd of next month. Our vendor sent the revised quote, and it is slightly lower than before. Parking will be closed on Monday because of road repairs. The professor posted the solutions to last week's problem set. Grandpa's birthday party is confirmed for Saturday evening.
+Warm regards, Rahul",0,S-extra,template_safe,claude
+"Dear Mr. Rao, Can we move our one-on-one to Wednesday afternoon? My cousin's wedding is on the 28th, so I will be away that week. The community clean-up drive collected over 200 kilos of plastic. Registrations for the 10K run open next week. Warm regards, Rahul",0,S-extra,template_safe,claude
+"Dear Mr. Rao, I have uploaded the meeting notes to the shared folder.",0,S-extra,template_safe,claude
+"Dear Mr. Rao, I have uploaded the meeting notes to the shared folder. The new bakery near the station makes great croissants. Total paid: Rs 1,240 including delivery. Please send a signed permission slip for the zoo trip. This month we planted forty trees along the lake path. Bus route 7 will run fifteen minutes late tomorrow.",0,S-extra,template_safe,claude
+"Dear Mr. Rao, Our team won the inter-college cricket final by three wickets.",0,S-extra,template_safe,claude
+"Dear Mr. Rao, Please use the side entrance this week while the lobby is being painted. Your order of two notebooks and a desk lamp has shipped. The new interns start next Tuesday, so say hello if you see them. It rained heavily all night, so the match was postponed. Temperatures are expected to drop to 14 degrees this weekend. Total paid: Rs 1,240 including delivery. Regards, Ravi",0,S-extra,template_safe,claude
+"Dear Mr. Rao, The electricity bill for November is ready to view. Your gym membership renews on the 3rd of next month. Regards, Neha",0,S-extra,template_safe,claude
+"Dear Mr. Rao, The library will stay open until nine during exam week.",0,S-extra,template_safe,claude
+"Dear Mr. Rao, The meeting room booking system is down until noon. Our team won the inter-college cricket final by three wickets. Your appointment at the dental clinic is confirmed for 10:30 am. Regards, Dev",0,S-extra,template_safe,claude
+"Dear Mr. Rao, The new interns start next Tuesday, so say hello if you see them. The swimming pool reopens after maintenance on Friday.",0,S-extra,template_safe,claude
+"Dear Mr. Rao, The professor posted the solutions to last week's problem set. The community clean-up drive collected over 200 kilos of plastic. Regards, Dev",0,S-extra,template_safe,claude
+"Dear customer,
+It rained heavily all night, so the match was postponed.",0,S-extra,template_safe,claude
+"Dear customer,
+Mom wants to know if you are coming for dinner on Sunday. Temperatures are expected to drop to 14 degrees this weekend. Grandpa's birthday party is confirmed for Saturday evening. I am working from home tomorrow because the plumber is coming.
+Thanks, Dev",0,S-extra,template_safe,claude
+"Dear customer,
+My cousin's wedding is on the 28th, so I will be away that week. Your refund will reach your account in five to seven working days. The community clean-up drive collected over 200 kilos of plastic. Your appointment at the dental clinic is confirmed for 10:30 am. We are planning a short trip to Mysore in January.
+See you soon, Rahul",0,S-extra,template_safe,claude
+"Dear customer,
+Our study group meets in room 204 after the lab. It rained heavily all night, so the match was postponed.
+Warm regards, Ananya",0,S-extra,template_safe,claude
+"Dear customer,
+Our vendor sent the revised quote, and it is slightly lower than before. Parking will be closed on Monday because of road repairs.",0,S-extra,template_safe,claude
+"Dear customer,
+Our vendor sent the revised quote, and it is slightly lower than before. Your table for four is booked for 8 pm on Saturday. The travel request for the Chennai visit has been approved. The quarterly report needs two more charts before it goes out.
+Regards, Ananya",0,S-extra,template_safe,claude
+"Dear customer,
+The community clean-up drive collected over 200 kilos of plastic. I have uploaded the meeting notes to the shared folder. Your table for four is booked for 8 pm on Saturday. Please use the side entrance this week while the lobby is being painted.
+Regards, Priya",0,S-extra,template_safe,claude
+"Dear customer,
+The electricity bill for November is ready to view.",0,S-extra,template_safe,claude
+"Dear customer,
+The quarterly report needs two more charts before it goes out. Bus route 7 will run fifteen minutes late tomorrow. The professor posted the solutions to last week's problem set. The community clean-up drive collected over 200 kilos of plastic.
+Regards, Neha",0,S-extra,template_safe,claude
+"Dear customer,
+The quarterly report needs two more charts before it goes out. Please send a signed permission slip for the zoo trip. I have uploaded the meeting notes to the shared folder.",0,S-extra,template_safe,claude
+"Dear customer,
+Your table for four is booked for 8 pm on Saturday.
+Best, Rahul",0,S-extra,template_safe,claude
+"Dear customer, Can we move our one-on-one to Wednesday afternoon?",0,S-extra,template_safe,claude
+"Dear customer, Can we move our one-on-one to Wednesday afternoon? The new bakery near the station makes great croissants. Our study group meets in room 204 after the lab.",0,S-extra,template_safe,claude
+"Dear customer, Grandpa's birthday party is confirmed for Saturday evening. See you soon, The Library Team",0,S-extra,template_safe,claude
+"Dear customer, I am working from home tomorrow because the plumber is coming. The travel request for the Chennai visit has been approved. This month we planted forty trees along the lake path. Thanks a lot, Ananya",0,S-extra,template_safe,claude
+"Dear customer, Mom wants to know if you are coming for dinner on Sunday. Our team won the inter-college cricket final by three wickets. The new interns start next Tuesday, so say hello if you see them. Our vendor sent the revised quote, and it is slightly lower than before. Our study group meets in room 204 after the lab. Thanks, Rahul",0,S-extra,template_safe,claude
+"Dear customer, My cousin's wedding is on the 28th, so I will be away that week. Total paid: Rs 1,240 including delivery. Your appointment at the dental clinic is confirmed for 10:30 am. Our team won the inter-college cricket final by three wickets. I am working from home tomorrow because the plumber is coming. The library will stay open until nine during exam week. Regards, Ravi",0,S-extra,template_safe,claude
+"Dear customer, Please send a signed permission slip for the zoo trip. The science fair projects are due on the 14th. The meeting room booking system is down until noon. Thanks a lot, Neha",0,S-extra,template_safe,claude
+"Dear customer, Please use the side entrance this week while the lobby is being painted. Your appointment at the dental clinic is confirmed for 10:30 am. My cousin's wedding is on the 28th, so I will be away that week. Parking will be closed on Monday because of road repairs. Our team won the inter-college cricket final by three wickets. This month we planted forty trees along the lake path. Cheers, Rahul",0,S-extra,template_safe,claude
+"Dear customer, The dog needs his vaccination next month. Can we move our one-on-one to Wednesday afternoon? I am working from home tomorrow because the plumber is coming. Our study group meets in room 204 after the lab. The travel request for the Chennai visit has been approved. Regards, Ravi",0,S-extra,template_safe,claude
+"Dear customer, The electricity bill for November is ready to view. The farmers market moves indoors during the monsoon. Total paid: Rs 1,240 including delivery. Grandpa's birthday party is confirmed for Saturday evening. Warm regards, Rahul",0,S-extra,template_safe,claude
+"Dear customer, The farmers market moves indoors during the monsoon. The dog needs his vaccination next month. Registrations for the 10K run open next week. I have uploaded the meeting notes to the shared folder. Can we move our one-on-one to Wednesday afternoon? See you soon, Dev",0,S-extra,template_safe,claude
+"Dear customer, The printer on the third floor is jammed again, so use the one near reception. The community clean-up drive collected over 200 kilos of plastic.",0,S-extra,template_safe,claude
+"Dear customer, The quarterly report needs two more charts before it goes out. The new interns start next Tuesday, so say hello if you see them. See you soon, Neha",0,S-extra,template_safe,claude
+"Dear customer, The swimming pool reopens after maintenance on Friday. Your appointment at the dental clinic is confirmed for 10:30 am. Please use the side entrance this week while the lobby is being painted. Your order of two notebooks and a desk lamp has shipped. Your gym membership renews on the 3rd of next month. My cousin's wedding is on the 28th, so I will be away that week. Regards, Kiran",0,S-extra,template_safe,claude
+"Dear customer, Volunteers are needed for the blood donation camp on Sunday. Best, Neha",0,S-extra,template_safe,claude
+"Dear customer, Volunteers are needed for the blood donation camp on Sunday. Our vendor sent the revised quote, and it is slightly lower than before. The farmers market moves indoors during the monsoon. Thanks a lot, Kiran",0,S-extra,template_safe,claude
+"Dear customer, Your refund will reach your account in five to seven working days. The library will stay open until nine during exam week. The swimming pool reopens after maintenance on Friday. Best, Priya",0,S-extra,template_safe,claude
+"Dear parents,
+Hope the mid-term went better than you expected. Your gym membership renews on the 3rd of next month. The professor posted the solutions to last week's problem set. Grandpa's birthday party is confirmed for Saturday evening. Your refund will reach your account in five to seven working days. Volunteers are needed for the blood donation camp on Sunday.
+Cheers, Kiran",0,S-extra,template_safe,claude
+"Dear parents,
+I am working from home tomorrow because the plumber is coming.",0,S-extra,template_safe,claude
+"Dear parents,
+Our study group meets in room 204 after the lab. Your refund will reach your account in five to seven working days. Bus route 7 will run fifteen minutes late tomorrow. The science fair projects are due on the 14th. This month we planted forty trees along the lake path. The professor posted the solutions to last week's problem set.",0,S-extra,template_safe,claude
+"Dear parents,
+The meeting room booking system is down until noon. Please send a signed permission slip for the zoo trip. Your table for four is booked for 8 pm on Saturday. It rained heavily all night, so the match was postponed. Our study group meets in room 204 after the lab.
+See you soon, Ravi",0,S-extra,template_safe,claude
+"Dear parents,
+This month we planted forty trees along the lake path. Your appointment at the dental clinic is confirmed for 10:30 am. The electricity bill for November is ready to view. Our vendor sent the revised quote, and it is slightly lower than before. Your gym membership renews on the 3rd of next month. Your table for four is booked for 8 pm on Saturday.
+Warm regards, Priya",0,S-extra,template_safe,claude
+"Dear parents,
+Your order of two notebooks and a desk lamp has shipped. The swimming pool reopens after maintenance on Friday. The new interns start next Tuesday, so say hello if you see them. The electricity bill for November is ready to view.",0,S-extra,template_safe,claude
+"Dear parents,
+Your table for four is booked for 8 pm on Saturday.",0,S-extra,template_safe,claude
+"Dear parents,
+Your table for four is booked for 8 pm on Saturday. Registrations for the 10K run open next week.",0,S-extra,template_safe,claude
+"Dear parents, It rained heavily all night, so the match was postponed. Registrations for the 10K run open next week. The science fair projects are due on the 14th. I hope the train is not delayed again tomorrow morning. Thanks a lot, Kiran",0,S-extra,template_safe,claude
+"Dear parents, Parking will be closed on Monday because of road repairs. The printer on the third floor is jammed again, so use the one near reception. Your table for four is booked for 8 pm on Saturday.",0,S-extra,template_safe,claude
+"Dear parents, Parking will be closed on Monday because of road repairs. Total paid: Rs 1,240 including delivery.",0,S-extra,template_safe,claude
+"Dear parents, Please send a signed permission slip for the zoo trip. Volunteers are needed for the blood donation camp on Sunday. I have uploaded the meeting notes to the shared folder. Our team won the inter-college cricket final by three wickets. Your appointment at the dental clinic is confirmed for 10:30 am. See you soon, Ravi",0,S-extra,template_safe,claude
+"Dear parents, Temperatures are expected to drop to 14 degrees this weekend. The science fair projects are due on the 14th. I finally fixed the leaking kitchen tap. The farmers market moves indoors during the monsoon. Your refund will reach your account in five to seven working days. Thanks, Neha",0,S-extra,template_safe,claude
+"Dear parents, Temperatures are expected to drop to 14 degrees this weekend. The swimming pool reopens after maintenance on Friday. Your refund will reach your account in five to seven working days. Hope the mid-term went better than you expected. This month we planted forty trees along the lake path. Thanks, The Library Team",0,S-extra,template_safe,claude
+"Dear parents, The farmers market moves indoors during the monsoon. Your order of two notebooks and a desk lamp has shipped. The new interns start next Tuesday, so say hello if you see them. I am working from home tomorrow because the plumber is coming. Temperatures are expected to drop to 14 degrees this weekend.",0,S-extra,template_safe,claude
+"Dear parents, The professor posted the solutions to last week's problem set. Thanks a lot, Priya",0,S-extra,template_safe,claude
+"Dear parents, The science fair projects are due on the 14th. The library will stay open until nine during exam week. Registrations for the 10K run open next week. Warm regards, The Library Team",0,S-extra,template_safe,claude
+"Dear parents, Total paid: Rs 1,240 including delivery. The swimming pool reopens after maintenance on Friday. Bus route 7 will run fifteen minutes late tomorrow. Your gym membership renews on the 3rd of next month. Warm regards, Kiran",0,S-extra,template_safe,claude
+"Dear parents, We are planning a short trip to Mysore in January. Our study group meets in room 204 after the lab. Cheers, Dev",0,S-extra,template_safe,claude
+"Dear parents, Your appointment at the dental clinic is confirmed for 10:30 am. We are planning a short trip to Mysore in January. Our vendor sent the revised quote, and it is slightly lower than before. The community clean-up drive collected over 200 kilos of plastic. Our book club is reading a mystery novel set in Goa. The travel request for the Chennai visit has been approved.",0,S-extra,template_safe,claude
+"Good morning,
+Bus route 7 will run fifteen minutes late tomorrow.",0,S-extra,template_safe,claude
+"Good morning,
+My cousin's wedding is on the 28th, so I will be away that week.
+Best, Neha",0,S-extra,template_safe,claude
+"Good morning,
+My cousin's wedding is on the 28th, so I will be away that week. The new bakery near the station makes great croissants. The swimming pool reopens after maintenance on Friday. I have uploaded the meeting notes to the shared folder. Our team won the inter-college cricket final by three wickets. The quarterly report needs two more charts before it goes out.
+Thanks a lot, Office Admin",0,S-extra,template_safe,claude
+"Good morning,
+Our team won the inter-college cricket final by three wickets. I finally fixed the leaking kitchen tap.
+Best, Kiran",0,S-extra,template_safe,claude
+"Good morning,
+Please send a signed permission slip for the zoo trip. Can we move our one-on-one to Wednesday afternoon?",0,S-extra,template_safe,claude
+"Good morning,
+Please use the side entrance this week while the lobby is being painted.",0,S-extra,template_safe,claude
+"Good morning,
+The farmers market moves indoors during the monsoon. Bus route 7 will run fifteen minutes late tomorrow. The dog needs his vaccination next month.
+See you soon, Dev",0,S-extra,template_safe,claude
+"Good morning,
+The farmers market moves indoors during the monsoon. Your order of two notebooks and a desk lamp has shipped. Bus route 7 will run fifteen minutes late tomorrow. This month we planted forty trees along the lake path. The science fair projects are due on the 14th.",0,S-extra,template_safe,claude
+"Good morning,
+The quarterly report needs two more charts before it goes out.
+See you soon, Kiran",0,S-extra,template_safe,claude
+"Good morning,
+This month we planted forty trees along the lake path. Lunch on Friday is at the South Indian place across the road. Parking will be closed on Monday because of road repairs. Total paid: Rs 1,240 including delivery. We are planning a short trip to Mysore in January. Our book club is reading a mystery novel set in Goa.
+Best, Dev",0,S-extra,template_safe,claude
+"Good morning,
+This month we planted forty trees along the lake path. The electricity bill for November is ready to view. Total paid: Rs 1,240 including delivery. Please use the side entrance this week while the lobby is being painted. The farmers market moves indoors during the monsoon.
+Best, Office Admin",0,S-extra,template_safe,claude
+"Good morning,
+Volunteers are needed for the blood donation camp on Sunday. Grandpa's birthday party is confirmed for Saturday evening. The library will stay open until nine during exam week. Lunch on Friday is at the South Indian place across the road.",0,S-extra,template_safe,claude
+"Good morning, I am working from home tomorrow because the plumber is coming. The printer on the third floor is jammed again, so use the one near reception. The electricity bill for November is ready to view.",0,S-extra,template_safe,claude
+"Good morning, Mom wants to know if you are coming for dinner on Sunday. We are planning a short trip to Mysore in January. The new interns start next Tuesday, so say hello if you see them. Registrations for the 10K run open next week. Your gym membership renews on the 3rd of next month. See you soon, Neha",0,S-extra,template_safe,claude
+"Good morning, Our team won the inter-college cricket final by three wickets. It rained heavily all night, so the match was postponed. Volunteers are needed for the blood donation camp on Sunday. The dog needs his vaccination next month. Please use the side entrance this week while the lobby is being painted.",0,S-extra,template_safe,claude
+"Good morning, Our vendor sent the revised quote, and it is slightly lower than before. This month we planted forty trees along the lake path. Thanks a lot, Priya",0,S-extra,template_safe,claude
+"Good morning, Please send a signed permission slip for the zoo trip. Regards, Neha",0,S-extra,template_safe,claude
+"Good morning, Registrations for the 10K run open next week. The printer on the third floor is jammed again, so use the one near reception. Our study group meets in room 204 after the lab. Temperatures are expected to drop to 14 degrees this weekend. My cousin's wedding is on the 28th, so I will be away that week.",0,S-extra,template_safe,claude
+"Good morning, Total paid: Rs 1,240 including delivery. Bus route 7 will run fifteen minutes late tomorrow. Volunteers are needed for the blood donation camp on Sunday. Best, Ananya",0,S-extra,template_safe,claude
+"Grandpa's birthday party is confirmed for Saturday evening. The meeting room booking system is down until noon. Mom wants to know if you are coming for dinner on Sunday. I hope the train is not delayed again tomorrow morning. Cheers, Neha",0,S-extra,template_safe,claude
+"Grandpa's birthday party is confirmed for Saturday evening. This month we planted forty trees along the lake path. The farmers market moves indoors during the monsoon. Please send a signed permission slip for the zoo trip.
+Regards, The Library Team",0,S-extra,template_safe,claude
+"Grandpa's birthday party is confirmed for Saturday evening. Volunteers are needed for the blood donation camp on Sunday. Can we move our one-on-one to Wednesday afternoon? The library will stay open until nine during exam week. Bus route 7 will run fifteen minutes late tomorrow. Parking will be closed on Monday because of road repairs. Thanks, Neha",0,S-extra,template_safe,claude
+"Grandpa's birthday party is confirmed for Saturday evening. Volunteers are needed for the blood donation camp on Sunday. It rained heavily all night, so the match was postponed. Can we move our one-on-one to Wednesday afternoon? The electricity bill for November is ready to view.",0,S-extra,template_safe,claude
+Grandpa's birthday party is confirmed for Saturday evening. Volunteers are needed for the blood donation camp on Sunday. The meeting room booking system is down until noon. The library will stay open until nine during exam week. Lunch on Friday is at the South Indian place across the road.,0,S-extra,template_safe,claude
+Grandpa's birthday party is confirmed for Saturday evening. Your gym membership renews on the 3rd of next month.,0,S-extra,template_safe,claude
+"Hello everyone,
+I am working from home tomorrow because the plumber is coming. Lunch on Friday is at the South Indian place across the road. Mom wants to know if you are coming for dinner on Sunday. The new interns start next Tuesday, so say hello if you see them. Our book club is reading a mystery novel set in Goa.
+Regards, The Library Team",0,S-extra,template_safe,claude
+"Hello everyone,
+I hope the train is not delayed again tomorrow morning.
+Best, Rahul",0,S-extra,template_safe,claude
+"Hello everyone,
+Lunch on Friday is at the South Indian place across the road. Your appointment at the dental clinic is confirmed for 10:30 am. It rained heavily all night, so the match was postponed. Volunteers are needed for the blood donation camp on Sunday.",0,S-extra,template_safe,claude
+"Hello everyone,
+Parking will be closed on Monday because of road repairs.
+See you soon, Neha",0,S-extra,template_safe,claude
+"Hello everyone,
+Registrations for the 10K run open next week. The new bakery near the station makes great croissants. It rained heavily all night, so the match was postponed. Grandpa's birthday party is confirmed for Saturday evening.
+Best, Ravi",0,S-extra,template_safe,claude
+"Hello everyone,
+The professor posted the solutions to last week's problem set. Can we move our one-on-one to Wednesday afternoon? The travel request for the Chennai visit has been approved. The swimming pool reopens after maintenance on Friday. Mom wants to know if you are coming for dinner on Sunday. The dog needs his vaccination next month.
+Thanks a lot, Kiran",0,S-extra,template_safe,claude
+"Hello everyone,
+The professor posted the solutions to last week's problem set. It rained heavily all night, so the match was postponed. The quarterly report needs two more charts before it goes out. Parking will be closed on Monday because of road repairs.",0,S-extra,template_safe,claude
+"Hello everyone,
+We are planning a short trip to Mysore in January.
+Regards, Neha",0,S-extra,template_safe,claude
+"Hello everyone,
+Your gym membership renews on the 3rd of next month. Your order of two notebooks and a desk lamp has shipped. The community clean-up drive collected over 200 kilos of plastic. Total paid: Rs 1,240 including delivery. Lunch on Friday is at the South Indian place across the road. Your refund will reach your account in five to seven working days.
+Warm regards, Ananya",0,S-extra,template_safe,claude
+"Hello everyone,
+Your order of two notebooks and a desk lamp has shipped. Lunch on Friday is at the South Indian place across the road. Total paid: Rs 1,240 including delivery. We are planning a short trip to Mysore in January. Temperatures are expected to drop to 14 degrees this weekend. I have uploaded the meeting notes to the shared folder.",0,S-extra,template_safe,claude
+"Hello everyone,
+Your refund will reach your account in five to seven working days. Your table for four is booked for 8 pm on Saturday. Your order of two notebooks and a desk lamp has shipped. Our book club is reading a mystery novel set in Goa. The professor posted the solutions to last week's problem set.
+Thanks a lot, Priya",0,S-extra,template_safe,claude
+"Hello everyone, Can we move our one-on-one to Wednesday afternoon? The travel request for the Chennai visit has been approved. Our study group meets in room 204 after the lab. See you soon, The Library Team",0,S-extra,template_safe,claude
+"Hello everyone, I have uploaded the meeting notes to the shared folder. Can we move our one-on-one to Wednesday afternoon? Please use the side entrance this week while the lobby is being painted. Bus route 7 will run fifteen minutes late tomorrow. Cheers, Ravi",0,S-extra,template_safe,claude
+"Hello everyone, I have uploaded the meeting notes to the shared folder. See you soon, Priya",0,S-extra,template_safe,claude
+"Hello everyone, It rained heavily all night, so the match was postponed. Can we move our one-on-one to Wednesday afternoon? The farmers market moves indoors during the monsoon. See you soon, Ananya",0,S-extra,template_safe,claude
+"Hello everyone, Lunch on Friday is at the South Indian place across the road. This month we planted forty trees along the lake path. The library will stay open until nine during exam week. The swimming pool reopens after maintenance on Friday. Your table for four is booked for 8 pm on Saturday. I hope the train is not delayed again tomorrow morning. See you soon, Rahul",0,S-extra,template_safe,claude
+"Hello everyone, Please send a signed permission slip for the zoo trip. The dog needs his vaccination next month.",0,S-extra,template_safe,claude
+"Hello everyone, The meeting room booking system is down until noon. Lunch on Friday is at the South Indian place across the road. I finally fixed the leaking kitchen tap. Your appointment at the dental clinic is confirmed for 10:30 am. Total paid: Rs 1,240 including delivery. Thanks a lot, Neha",0,S-extra,template_safe,claude
+"Hello everyone, The printer on the third floor is jammed again, so use the one near reception. Parking will be closed on Monday because of road repairs.",0,S-extra,template_safe,claude
+"Hello everyone, Total paid: Rs 1,240 including delivery. Please send a signed permission slip for the zoo trip. This month we planted forty trees along the lake path. Warm regards, Neha",0,S-extra,template_safe,claude
+"Hello everyone, We are planning a short trip to Mysore in January. I finally fixed the leaking kitchen tap. Your order of two notebooks and a desk lamp has shipped. The farmers market moves indoors during the monsoon.",0,S-extra,template_safe,claude
+"Hello team,
+Grandpa's birthday party is confirmed for Saturday evening. The dog needs his vaccination next month. This month we planted forty trees along the lake path. Your table for four is booked for 8 pm on Saturday.
+Thanks a lot, The Library Team",0,S-extra,template_safe,claude
+"Hello team,
+I have uploaded the meeting notes to the shared folder. Hope the mid-term went better than you expected. Grandpa's birthday party is confirmed for Saturday evening. The travel request for the Chennai visit has been approved.",0,S-extra,template_safe,claude
+"Hello team,
+I have uploaded the meeting notes to the shared folder. Your order of two notebooks and a desk lamp has shipped. Can we move our one-on-one to Wednesday afternoon? Your table for four is booked for 8 pm on Saturday.",0,S-extra,template_safe,claude
+"Hello team,
+It rained heavily all night, so the match was postponed. Can we move our one-on-one to Wednesday afternoon?
+Cheers, Ananya",0,S-extra,template_safe,claude
+"Hello team,
+Our team won the inter-college cricket final by three wickets. The meeting room booking system is down until noon. We are planning a short trip to Mysore in January. Mom wants to know if you are coming for dinner on Sunday. Temperatures are expected to drop to 14 degrees this weekend.",0,S-extra,template_safe,claude
+"Hello team,
+Please send a signed permission slip for the zoo trip. Temperatures are expected to drop to 14 degrees this weekend. The meeting room booking system is down until noon. The professor posted the solutions to last week's problem set. Parking will be closed on Monday because of road repairs.
+Warm regards, Dev",0,S-extra,template_safe,claude
+"Hello team,
+Registrations for the 10K run open next week.
+Best, Neha",0,S-extra,template_safe,claude
+"Hello team,
+The farmers market moves indoors during the monsoon. This month we planted forty trees along the lake path. Can we move our one-on-one to Wednesday afternoon? It rained heavily all night, so the match was postponed.
+Thanks a lot, Kiran",0,S-extra,template_safe,claude
+"Hello team,
+The library will stay open until nine during exam week. Our book club is reading a mystery novel set in Goa. The farmers market moves indoors during the monsoon. I have uploaded the meeting notes to the shared folder. Volunteers are needed for the blood donation camp on Sunday.
+See you soon, Rahul",0,S-extra,template_safe,claude
+"Hello team,
+The new interns start next Tuesday, so say hello if you see them. The community clean-up drive collected over 200 kilos of plastic. The swimming pool reopens after maintenance on Friday.
+Regards, Kiran",0,S-extra,template_safe,claude
+"Hello team,
+The new interns start next Tuesday, so say hello if you see them. We are planning a short trip to Mysore in January. The farmers market moves indoors during the monsoon. Our study group meets in room 204 after the lab.",0,S-extra,template_safe,claude
+"Hello team,
+The printer on the third floor is jammed again, so use the one near reception. Our study group meets in room 204 after the lab. This month we planted forty trees along the lake path. I am working from home tomorrow because the plumber is coming.
+See you soon, Dev",0,S-extra,template_safe,claude
+"Hello team,
+This month we planted forty trees along the lake path. The travel request for the Chennai visit has been approved. The science fair projects are due on the 14th. Bus route 7 will run fifteen minutes late tomorrow. Your refund will reach your account in five to seven working days. The professor posted the solutions to last week's problem set.",0,S-extra,template_safe,claude
+"Hello team,
+Total paid: Rs 1,240 including delivery. We are planning a short trip to Mysore in January.",0,S-extra,template_safe,claude
+"Hello team,
+Your gym membership renews on the 3rd of next month. Your table for four is booked for 8 pm on Saturday. The library will stay open until nine during exam week. Bus route 7 will run fifteen minutes late tomorrow.
+Thanks, Ravi",0,S-extra,template_safe,claude
+"Hello team, Bus route 7 will run fifteen minutes late tomorrow. Your gym membership renews on the 3rd of next month. Our study group meets in room 204 after the lab. Our vendor sent the revised quote, and it is slightly lower than before. We are planning a short trip to Mysore in January.",0,S-extra,template_safe,claude
+"Hello team, Hope the mid-term went better than you expected. Please send a signed permission slip for the zoo trip. Regards, Ravi",0,S-extra,template_safe,claude
+"Hello team, I finally fixed the leaking kitchen tap.",0,S-extra,template_safe,claude
+"Hello team, It rained heavily all night, so the match was postponed.",0,S-extra,template_safe,claude
+"Hello team, Mom wants to know if you are coming for dinner on Sunday. The farmers market moves indoors during the monsoon. I am working from home tomorrow because the plumber is coming. Registrations for the 10K run open next week. I have uploaded the meeting notes to the shared folder. We are planning a short trip to Mysore in January. See you soon, Office Admin",0,S-extra,template_safe,claude
+"Hello team, Please use the side entrance this week while the lobby is being painted. Thanks, Office Admin",0,S-extra,template_safe,claude
+"Hello team, Registrations for the 10K run open next week. Please send a signed permission slip for the zoo trip. Your order of two notebooks and a desk lamp has shipped.",0,S-extra,template_safe,claude
+"Hello team, The electricity bill for November is ready to view. Parking will be closed on Monday because of road repairs. This month we planted forty trees along the lake path. Our vendor sent the revised quote, and it is slightly lower than before. It rained heavily all night, so the match was postponed. Your refund will reach your account in five to seven working days.",0,S-extra,template_safe,claude
+"Hello team, The library will stay open until nine during exam week.",0,S-extra,template_safe,claude
+"Hello team, The library will stay open until nine during exam week. Mom wants to know if you are coming for dinner on Sunday. I am working from home tomorrow because the plumber is coming. Best, Neha",0,S-extra,template_safe,claude
+"Hello team, The new bakery near the station makes great croissants. Cheers, Ravi",0,S-extra,template_safe,claude
+"Hello team, The new interns start next Tuesday, so say hello if you see them. I hope the train is not delayed again tomorrow morning. See you soon, Office Admin",0,S-extra,template_safe,claude
+"Hello team, The travel request for the Chennai visit has been approved. Best, Rahul",0,S-extra,template_safe,claude
+"Hello team, Your gym membership renews on the 3rd of next month. Total paid: Rs 1,240 including delivery. The community clean-up drive collected over 200 kilos of plastic. The professor posted the solutions to last week's problem set.",0,S-extra,template_safe,claude
+"Hey Sana,
+Grandpa's birthday party is confirmed for Saturday evening. Your refund will reach your account in five to seven working days. Your table for four is booked for 8 pm on Saturday. Bus route 7 will run fifteen minutes late tomorrow.
+Thanks a lot, Office Admin",0,S-extra,template_safe,claude
+"Hey Sana,
+Hope the mid-term went better than you expected. Please send a signed permission slip for the zoo trip. Registrations for the 10K run open next week. I finally fixed the leaking kitchen tap. The farmers market moves indoors during the monsoon.",0,S-extra,template_safe,claude
+"Hey Sana,
+I finally fixed the leaking kitchen tap. The library will stay open until nine during exam week. The printer on the third floor is jammed again, so use the one near reception. Our study group meets in room 204 after the lab.
+Best, Dev",0,S-extra,template_safe,claude
+"Hey Sana,
+Lunch on Friday is at the South Indian place across the road. This month we planted forty trees along the lake path. Your appointment at the dental clinic is confirmed for 10:30 am.",0,S-extra,template_safe,claude
+"Hey Sana,
+Our study group meets in room 204 after the lab.",0,S-extra,template_safe,claude
+"Hey Sana,
+Our vendor sent the revised quote, and it is slightly lower than before. This month we planted forty trees along the lake path.",0,S-extra,template_safe,claude
+"Hey Sana,
+Parking will be closed on Monday because of road repairs. Lunch on Friday is at the South Indian place across the road. The printer on the third floor is jammed again, so use the one near reception. Grandpa's birthday party is confirmed for Saturday evening. Total paid: Rs 1,240 including delivery.",0,S-extra,template_safe,claude
+"Hey Sana,
+The library will stay open until nine during exam week. I have uploaded the meeting notes to the shared folder. Registrations for the 10K run open next week. I am working from home tomorrow because the plumber is coming. The science fair projects are due on the 14th. Can we move our one-on-one to Wednesday afternoon?
+Best, Kiran",0,S-extra,template_safe,claude
+"Hey Sana,
+The meeting room booking system is down until noon. Temperatures are expected to drop to 14 degrees this weekend. Parking will be closed on Monday because of road repairs. The travel request for the Chennai visit has been approved. It rained heavily all night, so the match was postponed.
+Warm regards, Neha",0,S-extra,template_safe,claude
+"Hey Sana,
+The new bakery near the station makes great croissants.
+Regards, Rahul",0,S-extra,template_safe,claude
+"Hey Sana,
+The printer on the third floor is jammed again, so use the one near reception. I hope the train is not delayed again tomorrow morning. Our study group meets in room 204 after the lab. Your table for four is booked for 8 pm on Saturday.
+See you soon, Rahul",0,S-extra,template_safe,claude
+"Hey Sana,
+This month we planted forty trees along the lake path. Please send a signed permission slip for the zoo trip. Your gym membership renews on the 3rd of next month. The community clean-up drive collected over 200 kilos of plastic.",0,S-extra,template_safe,claude
+"Hey Sana,
+Volunteers are needed for the blood donation camp on Sunday. It rained heavily all night, so the match was postponed. Our book club is reading a mystery novel set in Goa.
+Regards, The Library Team",0,S-extra,template_safe,claude
+"Hey Sana, Hope the mid-term went better than you expected. Bus route 7 will run fifteen minutes late tomorrow.",0,S-extra,template_safe,claude
+"Hey Sana, It rained heavily all night, so the match was postponed. The new bakery near the station makes great croissants. Your order of two notebooks and a desk lamp has shipped. Your gym membership renews on the 3rd of next month. I finally fixed the leaking kitchen tap. See you soon, Priya",0,S-extra,template_safe,claude
+"Hey Sana, Mom wants to know if you are coming for dinner on Sunday. Please use the side entrance this week while the lobby is being painted. The library will stay open until nine during exam week. I am working from home tomorrow because the plumber is coming. The community clean-up drive collected over 200 kilos of plastic.",0,S-extra,template_safe,claude
+"Hey Sana, Mom wants to know if you are coming for dinner on Sunday. Volunteers are needed for the blood donation camp on Sunday. This month we planted forty trees along the lake path. Please use the side entrance this week while the lobby is being painted. Your gym membership renews on the 3rd of next month. Lunch on Friday is at the South Indian place across the road. Cheers, Kiran",0,S-extra,template_safe,claude
+"Hey Sana, Our team won the inter-college cricket final by three wickets. I am working from home tomorrow because the plumber is coming. Registrations for the 10K run open next week. Bus route 7 will run fifteen minutes late tomorrow. Regards, Office Admin",0,S-extra,template_safe,claude
+"Hey Sana, Please use the side entrance this week while the lobby is being painted. Mom wants to know if you are coming for dinner on Sunday. The community clean-up drive collected over 200 kilos of plastic. I hope the train is not delayed again tomorrow morning. Temperatures are expected to drop to 14 degrees this weekend.",0,S-extra,template_safe,claude
+"Hey Sana, This month we planted forty trees along the lake path. Can we move our one-on-one to Wednesday afternoon? The new bakery near the station makes great croissants. Our book club is reading a mystery novel set in Goa. Registrations for the 10K run open next week.",0,S-extra,template_safe,claude
+"Hey Sana, Total paid: Rs 1,240 including delivery. See you soon, Neha",0,S-extra,template_safe,claude
+"Hey Sana, Total paid: Rs 1,240 including delivery. The community clean-up drive collected over 200 kilos of plastic. Your order of two notebooks and a desk lamp has shipped. Our team won the inter-college cricket final by three wickets. The printer on the third floor is jammed again, so use the one near reception. I am working from home tomorrow because the plumber is coming. See you soon, Kiran",0,S-extra,template_safe,claude
+"Hey Sana, Volunteers are needed for the blood donation camp on Sunday.",0,S-extra,template_safe,claude
+"Hey Sana, We are planning a short trip to Mysore in January.",0,S-extra,template_safe,claude
+"Hey Sana, Your order of two notebooks and a desk lamp has shipped. It rained heavily all night, so the match was postponed. The electricity bill for November is ready to view. Please use the side entrance this week while the lobby is being painted. Your refund will reach your account in five to seven working days. Regards, Office Admin",0,S-extra,template_safe,claude
+"Hey Sana, Your table for four is booked for 8 pm on Saturday. My cousin's wedding is on the 28th, so I will be away that week. Please use the side entrance this week while the lobby is being painted. Your order of two notebooks and a desk lamp has shipped. The new interns start next Tuesday, so say hello if you see them. Cheers, The Library Team",0,S-extra,template_safe,claude
+"Hey Sana, Your table for four is booked for 8 pm on Saturday. Temperatures are expected to drop to 14 degrees this weekend. Our study group meets in room 204 after the lab. The travel request for the Chennai visit has been approved. The printer on the third floor is jammed again, so use the one near reception. The dog needs his vaccination next month.",0,S-extra,template_safe,claude
+"Hey,
+My cousin's wedding is on the 28th, so I will be away that week. Our team won the inter-college cricket final by three wickets. This month we planted forty trees along the lake path. Grandpa's birthday party is confirmed for Saturday evening.
+See you soon, Kiran",0,S-extra,template_safe,claude
+"Hey,
+Our team won the inter-college cricket final by three wickets. Our study group meets in room 204 after the lab. My cousin's wedding is on the 28th, so I will be away that week.",0,S-extra,template_safe,claude
+"Hey,
+Please send a signed permission slip for the zoo trip. Grandpa's birthday party is confirmed for Saturday evening. The dog needs his vaccination next month. Your table for four is booked for 8 pm on Saturday.
+See you soon, Priya",0,S-extra,template_safe,claude
+"Hey,
+The meeting room booking system is down until noon. Hope the mid-term went better than you expected. I have uploaded the meeting notes to the shared folder.
+See you soon, Priya",0,S-extra,template_safe,claude
+"Hey,
+The printer on the third floor is jammed again, so use the one near reception. Mom wants to know if you are coming for dinner on Sunday. Hope the mid-term went better than you expected. Bus route 7 will run fifteen minutes late tomorrow. Your order of two notebooks and a desk lamp has shipped.",0,S-extra,template_safe,claude
+"Hey,
+The quarterly report needs two more charts before it goes out. I am working from home tomorrow because the plumber is coming. Your appointment at the dental clinic is confirmed for 10:30 am. The meeting room booking system is down until noon. Mom wants to know if you are coming for dinner on Sunday.
+Regards, Ananya",0,S-extra,template_safe,claude
+"Hey,
+The travel request for the Chennai visit has been approved.",0,S-extra,template_safe,claude
+"Hey,
+Your refund will reach your account in five to seven working days.
+Warm regards, Neha",0,S-extra,template_safe,claude
+"Hey, I have uploaded the meeting notes to the shared folder. It rained heavily all night, so the match was postponed. I hope the train is not delayed again tomorrow morning. My cousin's wedding is on the 28th, so I will be away that week. Thanks, Office Admin",0,S-extra,template_safe,claude
+"Hey, The community clean-up drive collected over 200 kilos of plastic. Your refund will reach your account in five to seven working days. This month we planted forty trees along the lake path. Bus route 7 will run fifteen minutes late tomorrow. The library will stay open until nine during exam week. The farmers market moves indoors during the monsoon.",0,S-extra,template_safe,claude
+"Hey, The dog needs his vaccination next month. Lunch on Friday is at the South Indian place across the road. My cousin's wedding is on the 28th, so I will be away that week. Mom wants to know if you are coming for dinner on Sunday.",0,S-extra,template_safe,claude
+"Hey, The dog needs his vaccination next month. Please send a signed permission slip for the zoo trip. Lunch on Friday is at the South Indian place across the road. See you soon, Priya",0,S-extra,template_safe,claude
+"Hey, The science fair projects are due on the 14th. Our study group meets in room 204 after the lab. I have uploaded the meeting notes to the shared folder. Your order of two notebooks and a desk lamp has shipped. The printer on the third floor is jammed again, so use the one near reception. Warm regards, Rahul",0,S-extra,template_safe,claude
+"Hey, Volunteers are needed for the blood donation camp on Sunday. Cheers, The Library Team",0,S-extra,template_safe,claude
+"Hey, Your refund will reach your account in five to seven working days. The swimming pool reopens after maintenance on Friday. Temperatures are expected to drop to 14 degrees this weekend. The science fair projects are due on the 14th. Hope the mid-term went better than you expected. I finally fixed the leaking kitchen tap. Thanks, Priya",0,S-extra,template_safe,claude
+"Hi Arjun,
+Lunch on Friday is at the South Indian place across the road. Volunteers are needed for the blood donation camp on Sunday.
+Thanks, Dev",0,S-extra,template_safe,claude
+"Hi Arjun,
+My cousin's wedding is on the 28th, so I will be away that week. Bus route 7 will run fifteen minutes late tomorrow. Total paid: Rs 1,240 including delivery. Temperatures are expected to drop to 14 degrees this weekend. The library will stay open until nine during exam week. The swimming pool reopens after maintenance on Friday.
+See you soon, Office Admin",0,S-extra,template_safe,claude
+"Hi Arjun,
+Parking will be closed on Monday because of road repairs. The library will stay open until nine during exam week.",0,S-extra,template_safe,claude
+"Hi Arjun,
+Please use the side entrance this week while the lobby is being painted. The travel request for the Chennai visit has been approved. Parking will be closed on Monday because of road repairs. The farmers market moves indoors during the monsoon. The swimming pool reopens after maintenance on Friday.",0,S-extra,template_safe,claude
+"Hi Arjun,
+The dog needs his vaccination next month.",0,S-extra,template_safe,claude
+"Hi Arjun,
+The dog needs his vaccination next month. Our team won the inter-college cricket final by three wickets. The swimming pool reopens after maintenance on Friday. The new bakery near the station makes great croissants.",0,S-extra,template_safe,claude
+"Hi Arjun,
+The library will stay open until nine during exam week. I am working from home tomorrow because the plumber is coming. Your table for four is booked for 8 pm on Saturday. Our vendor sent the revised quote, and it is slightly lower than before. Our team won the inter-college cricket final by three wickets.
+Cheers, Office Admin",0,S-extra,template_safe,claude
+"Hi Arjun,
+The science fair projects are due on the 14th. I have uploaded the meeting notes to the shared folder. I finally fixed the leaking kitchen tap.",0,S-extra,template_safe,claude
+"Hi Arjun,
+This month we planted forty trees along the lake path. The dog needs his vaccination next month. Temperatures are expected to drop to 14 degrees this weekend.
+Warm regards, Neha",0,S-extra,template_safe,claude
+"Hi Arjun,
+Your gym membership renews on the 3rd of next month. My cousin's wedding is on the 28th, so I will be away that week. The library will stay open until nine during exam week. I hope the train is not delayed again tomorrow morning.",0,S-extra,template_safe,claude
+"Hi Arjun, My cousin's wedding is on the 28th, so I will be away that week.",0,S-extra,template_safe,claude
+"Hi Arjun, Please send a signed permission slip for the zoo trip.",0,S-extra,template_safe,claude
+"Hi Arjun, The dog needs his vaccination next month. Your refund will reach your account in five to seven working days. Thanks a lot, Rahul",0,S-extra,template_safe,claude
+"Hi Arjun, The professor posted the solutions to last week's problem set. The science fair projects are due on the 14th. I am working from home tomorrow because the plumber is coming. Your table for four is booked for 8 pm on Saturday. Thanks a lot, Ravi",0,S-extra,template_safe,claude
+"Hi Arjun, This month we planted forty trees along the lake path. The printer on the third floor is jammed again, so use the one near reception. Please use the side entrance this week while the lobby is being painted. The library will stay open until nine during exam week. Lunch on Friday is at the South Indian place across the road. Grandpa's birthday party is confirmed for Saturday evening. Thanks a lot, The Library Team",0,S-extra,template_safe,claude
+"Hi Meera,
+I finally fixed the leaking kitchen tap. The travel request for the Chennai visit has been approved. Your table for four is booked for 8 pm on Saturday. This month we planted forty trees along the lake path.
+Regards, Dev",0,S-extra,template_safe,claude
+"Hi Meera,
+Our book club is reading a mystery novel set in Goa.",0,S-extra,template_safe,claude
+"Hi Meera,
+Please use the side entrance this week while the lobby is being painted. Our study group meets in room 204 after the lab. The science fair projects are due on the 14th.",0,S-extra,template_safe,claude
+"Hi Meera,
+Please use the side entrance this week while the lobby is being painted. The library will stay open until nine during exam week.",0,S-extra,template_safe,claude
+"Hi Meera,
+Please use the side entrance this week while the lobby is being painted. The quarterly report needs two more charts before it goes out. I am working from home tomorrow because the plumber is coming. The meeting room booking system is down until noon.",0,S-extra,template_safe,claude
+"Hi Meera,
+The dog needs his vaccination next month. The printer on the third floor is jammed again, so use the one near reception. Grandpa's birthday party is confirmed for Saturday evening. The electricity bill for November is ready to view. The new interns start next Tuesday, so say hello if you see them. Your order of two notebooks and a desk lamp has shipped.",0,S-extra,template_safe,claude
+"Hi Meera,
+The professor posted the solutions to last week's problem set. Lunch on Friday is at the South Indian place across the road. Our study group meets in room 204 after the lab. Your refund will reach your account in five to seven working days. Hope the mid-term went better than you expected.",0,S-extra,template_safe,claude
+"Hi Meera,
+The professor posted the solutions to last week's problem set. Our team won the inter-college cricket final by three wickets.
+Cheers, Kiran",0,S-extra,template_safe,claude
+"Hi Meera,
+The quarterly report needs two more charts before it goes out. Your table for four is booked for 8 pm on Saturday. Our vendor sent the revised quote, and it is slightly lower than before. Your gym membership renews on the 3rd of next month.
+Cheers, Ravi",0,S-extra,template_safe,claude
+"Hi Meera,
+The swimming pool reopens after maintenance on Friday.",0,S-extra,template_safe,claude
+"Hi Meera,
+The travel request for the Chennai visit has been approved. It rained heavily all night, so the match was postponed. The swimming pool reopens after maintenance on Friday. Your order of two notebooks and a desk lamp has shipped. The community clean-up drive collected over 200 kilos of plastic.
+Regards, The Library Team",0,S-extra,template_safe,claude
+"Hi Meera,
+Volunteers are needed for the blood donation camp on Sunday. Lunch on Friday is at the South Indian place across the road. My cousin's wedding is on the 28th, so I will be away that week. Hope the mid-term went better than you expected. I hope the train is not delayed again tomorrow morning.
+Regards, Ravi",0,S-extra,template_safe,claude
+"Hi Meera,
+Your refund will reach your account in five to seven working days. Temperatures are expected to drop to 14 degrees this weekend.",0,S-extra,template_safe,claude
+"Hi Meera, I have uploaded the meeting notes to the shared folder. The travel request for the Chennai visit has been approved. Grandpa's birthday party is confirmed for Saturday evening. Our team won the inter-college cricket final by three wickets. The swimming pool reopens after maintenance on Friday. The new bakery near the station makes great croissants.",0,S-extra,template_safe,claude
+"Hi Meera, I hope the train is not delayed again tomorrow morning. Regards, Office Admin",0,S-extra,template_safe,claude
+"Hi Meera, It rained heavily all night, so the match was postponed. See you soon, Rahul",0,S-extra,template_safe,claude
+"Hi Meera, Our team won the inter-college cricket final by three wickets. Grandpa's birthday party is confirmed for Saturday evening. I finally fixed the leaking kitchen tap. Regards, Rahul",0,S-extra,template_safe,claude
+"Hi Meera, Please send a signed permission slip for the zoo trip. The library will stay open until nine during exam week. Your table for four is booked for 8 pm on Saturday. We are planning a short trip to Mysore in January. Thanks a lot, Priya",0,S-extra,template_safe,claude
+"Hi Meera, Registrations for the 10K run open next week. The swimming pool reopens after maintenance on Friday. The travel request for the Chennai visit has been approved. Lunch on Friday is at the South Indian place across the road. Cheers, The Library Team",0,S-extra,template_safe,claude
+"Hi Meera, Your appointment at the dental clinic is confirmed for 10:30 am. My cousin's wedding is on the 28th, so I will be away that week. Parking will be closed on Monday because of road repairs. Registrations for the 10K run open next week. Warm regards, Rahul",0,S-extra,template_safe,claude
+"Hi folks,
+I finally fixed the leaking kitchen tap. Lunch on Friday is at the South Indian place across the road. The new bakery near the station makes great croissants. Volunteers are needed for the blood donation camp on Sunday. Mom wants to know if you are coming for dinner on Sunday.
+Cheers, Rahul",0,S-extra,template_safe,claude
+"Hi folks,
+Parking will be closed on Monday because of road repairs. Our team won the inter-college cricket final by three wickets. The dog needs his vaccination next month. Volunteers are needed for the blood donation camp on Sunday.
+Warm regards, Priya",0,S-extra,template_safe,claude
+"Hi folks,
+Parking will be closed on Monday because of road repairs. The professor posted the solutions to last week's problem set. We are planning a short trip to Mysore in January.",0,S-extra,template_safe,claude
+"Hi folks,
+Please send a signed permission slip for the zoo trip. Our vendor sent the revised quote, and it is slightly lower than before. Your refund will reach your account in five to seven working days. The meeting room booking system is down until noon. Your table for four is booked for 8 pm on Saturday.",0,S-extra,template_safe,claude
+"Hi folks,
+Please use the side entrance this week while the lobby is being painted.
+Regards, Dev",0,S-extra,template_safe,claude
+"Hi folks,
+Registrations for the 10K run open next week. I have uploaded the meeting notes to the shared folder. The farmers market moves indoors during the monsoon. The meeting room booking system is down until noon.",0,S-extra,template_safe,claude
+"Hi folks,
+The electricity bill for November is ready to view. My cousin's wedding is on the 28th, so I will be away that week.",0,S-extra,template_safe,claude
+"Hi folks,
+The swimming pool reopens after maintenance on Friday. Lunch on Friday is at the South Indian place across the road. Can we move our one-on-one to Wednesday afternoon? The meeting room booking system is down until noon. The farmers market moves indoors during the monsoon.",0,S-extra,template_safe,claude
+"Hi folks,
+Your table for four is booked for 8 pm on Saturday. The professor posted the solutions to last week's problem set. Mom wants to know if you are coming for dinner on Sunday. Our study group meets in room 204 after the lab. Please send a signed permission slip for the zoo trip. I am working from home tomorrow because the plumber is coming.",0,S-extra,template_safe,claude
+"Hi folks, Bus route 7 will run fifteen minutes late tomorrow. Our team won the inter-college cricket final by three wickets. The professor posted the solutions to last week's problem set.",0,S-extra,template_safe,claude
+"Hi folks, Hope the mid-term went better than you expected. Best, Kiran",0,S-extra,template_safe,claude
+"Hi folks, I am working from home tomorrow because the plumber is coming. Hope the mid-term went better than you expected. The swimming pool reopens after maintenance on Friday. Our book club is reading a mystery novel set in Goa. See you soon, Dev",0,S-extra,template_safe,claude
+"Hi folks, I hope the train is not delayed again tomorrow morning. The professor posted the solutions to last week's problem set. Grandpa's birthday party is confirmed for Saturday evening. Thanks, Neha",0,S-extra,template_safe,claude
+"Hi folks, Lunch on Friday is at the South Indian place across the road. Total paid: Rs 1,240 including delivery. This month we planted forty trees along the lake path.",0,S-extra,template_safe,claude
+"Hi folks, Our team won the inter-college cricket final by three wickets. It rained heavily all night, so the match was postponed. Cheers, Office Admin",0,S-extra,template_safe,claude
+"Hi folks, Parking will be closed on Monday because of road repairs. Registrations for the 10K run open next week. Our vendor sent the revised quote, and it is slightly lower than before. Your appointment at the dental clinic is confirmed for 10:30 am. Regards, Dev",0,S-extra,template_safe,claude
+"Hi folks, Registrations for the 10K run open next week. Total paid: Rs 1,240 including delivery. Your table for four is booked for 8 pm on Saturday. Hope the mid-term went better than you expected. I hope the train is not delayed again tomorrow morning. Your gym membership renews on the 3rd of next month. Thanks a lot, Ananya",0,S-extra,template_safe,claude
+"Hi folks, The electricity bill for November is ready to view.",0,S-extra,template_safe,claude
+"Hi folks, The science fair projects are due on the 14th. Please send a signed permission slip for the zoo trip. Our vendor sent the revised quote, and it is slightly lower than before. The meeting room booking system is down until noon. Warm regards, Priya",0,S-extra,template_safe,claude
+"Hi folks, This month we planted forty trees along the lake path. Please use the side entrance this week while the lobby is being painted. Our vendor sent the revised quote, and it is slightly lower than before. Best, Kiran",0,S-extra,template_safe,claude
+"Hi folks, Total paid: Rs 1,240 including delivery. I hope the train is not delayed again tomorrow morning. Please use the side entrance this week while the lobby is being painted. The swimming pool reopens after maintenance on Friday.",0,S-extra,template_safe,claude
+"Hi folks, Your refund will reach your account in five to seven working days. I hope the train is not delayed again tomorrow morning. Our team won the inter-college cricket final by three wickets. The meeting room booking system is down until noon. The electricity bill for November is ready to view. I have uploaded the meeting notes to the shared folder. Cheers, Office Admin",0,S-extra,template_safe,claude
+Hope the mid-term went better than you expected.,0,S-extra,template_safe,claude
+"I am working from home tomorrow because the plumber is coming. Hope the mid-term went better than you expected. Please use the side entrance this week while the lobby is being painted. Lunch on Friday is at the South Indian place across the road. The professor posted the solutions to last week's problem set.
+Cheers, Kiran",0,S-extra,template_safe,claude
+"I finally fixed the leaking kitchen tap. Our team won the inter-college cricket final by three wickets. We are planning a short trip to Mysore in January. Parking will be closed on Monday because of road repairs. The community clean-up drive collected over 200 kilos of plastic. This month we planted forty trees along the lake path. Regards, Kiran",0,S-extra,template_safe,claude
+"I finally fixed the leaking kitchen tap. The meeting room booking system is down until noon. Total paid: Rs 1,240 including delivery. Parking will be closed on Monday because of road repairs. Your refund will reach your account in five to seven working days. Temperatures are expected to drop to 14 degrees this weekend.",0,S-extra,template_safe,claude
+I have uploaded the meeting notes to the shared folder.,0,S-extra,template_safe,claude
+"I have uploaded the meeting notes to the shared folder. Grandpa's birthday party is confirmed for Saturday evening. My cousin's wedding is on the 28th, so I will be away that week. The swimming pool reopens after maintenance on Friday.",0,S-extra,template_safe,claude
+"I have uploaded the meeting notes to the shared folder. Our book club is reading a mystery novel set in Goa. My cousin's wedding is on the 28th, so I will be away that week. Our vendor sent the revised quote, and it is slightly lower than before.
+Regards, Office Admin",0,S-extra,template_safe,claude
+"I have uploaded the meeting notes to the shared folder. The printer on the third floor is jammed again, so use the one near reception. Mom wants to know if you are coming for dinner on Sunday.
+Thanks, Office Admin",0,S-extra,template_safe,claude
+"I hope the train is not delayed again tomorrow morning. Total paid: Rs 1,240 including delivery. Mom wants to know if you are coming for dinner on Sunday. Our book club is reading a mystery novel set in Goa. Your order of two notebooks and a desk lamp has shipped. Cheers, Ravi",0,S-extra,template_safe,claude
+"It rained heavily all night, so the match was postponed.",0,S-extra,template_safe,claude
+"It rained heavily all night, so the match was postponed. Bus route 7 will run fifteen minutes late tomorrow. Thanks, Kiran",0,S-extra,template_safe,claude
+"Mom wants to know if you are coming for dinner on Sunday.
+See you soon, Rahul",0,S-extra,template_safe,claude
+"Mom wants to know if you are coming for dinner on Sunday. The community clean-up drive collected over 200 kilos of plastic. Best, Priya",0,S-extra,template_safe,claude
+Mom wants to know if you are coming for dinner on Sunday. The meeting room booking system is down until noon.,0,S-extra,template_safe,claude
+"Mom wants to know if you are coming for dinner on Sunday. Your refund will reach your account in five to seven working days. Can we move our one-on-one to Wednesday afternoon? My cousin's wedding is on the 28th, so I will be away that week. The dog needs his vaccination next month.",0,S-extra,template_safe,claude
+"My cousin's wedding is on the 28th, so I will be away that week. The new interns start next Tuesday, so say hello if you see them. Please send a signed permission slip for the zoo trip. Your refund will reach your account in five to seven working days. Can we move our one-on-one to Wednesday afternoon? The community clean-up drive collected over 200 kilos of plastic. Cheers, Ananya",0,S-extra,template_safe,claude
+"Our book club is reading a mystery novel set in Goa. The community clean-up drive collected over 200 kilos of plastic. The meeting room booking system is down until noon.
+Thanks, Dev",0,S-extra,template_safe,claude
+Our team won the inter-college cricket final by three wickets. The library will stay open until nine during exam week. The professor posted the solutions to last week's problem set. Lunch on Friday is at the South Indian place across the road.,0,S-extra,template_safe,claude
+"Our vendor sent the revised quote, and it is slightly lower than before. I have uploaded the meeting notes to the shared folder. Warm regards, Neha",0,S-extra,template_safe,claude
+Parking will be closed on Monday because of road repairs. Our book club is reading a mystery novel set in Goa.,0,S-extra,template_safe,claude
+"Please send a signed permission slip for the zoo trip. The farmers market moves indoors during the monsoon. We are planning a short trip to Mysore in January. Thanks a lot, Dev",0,S-extra,template_safe,claude
+"Please use the side entrance this week while the lobby is being painted.
+Best, Ananya",0,S-extra,template_safe,claude
+"Please use the side entrance this week while the lobby is being painted. Your gym membership renews on the 3rd of next month. Temperatures are expected to drop to 14 degrees this weekend.
+Thanks a lot, Neha",0,S-extra,template_safe,claude
+"Registrations for the 10K run open next week. Parking will be closed on Monday because of road repairs. Our vendor sent the revised quote, and it is slightly lower than before. I finally fixed the leaking kitchen tap.",0,S-extra,template_safe,claude
+The dog needs his vaccination next month. Grandpa's birthday party is confirmed for Saturday evening.,0,S-extra,template_safe,claude
+"The dog needs his vaccination next month. I am working from home tomorrow because the plumber is coming. Hope the mid-term went better than you expected. Your order of two notebooks and a desk lamp has shipped. Lunch on Friday is at the South Indian place across the road. Your table for four is booked for 8 pm on Saturday. See you soon, Dev",0,S-extra,template_safe,claude
+"The electricity bill for November is ready to view. I finally fixed the leaking kitchen tap. Your refund will reach your account in five to seven working days. We are planning a short trip to Mysore in January. The community clean-up drive collected over 200 kilos of plastic. The professor posted the solutions to last week's problem set.
+Cheers, Rahul",0,S-extra,template_safe,claude
+"The electricity bill for November is ready to view. It rained heavily all night, so the match was postponed. The library will stay open until nine during exam week. The professor posted the solutions to last week's problem set. Total paid: Rs 1,240 including delivery.
+Regards, Ananya",0,S-extra,template_safe,claude
+"The library will stay open until nine during exam week. Our vendor sent the revised quote, and it is slightly lower than before. Registrations for the 10K run open next week. Warm regards, Rahul",0,S-extra,template_safe,claude
+"The library will stay open until nine during exam week. Thanks, Kiran",0,S-extra,template_safe,claude
+The meeting room booking system is down until noon. Parking will be closed on Monday because of road repairs. Your refund will reach your account in five to seven working days. Our study group meets in room 204 after the lab. The dog needs his vaccination next month. The new bakery near the station makes great croissants.,0,S-extra,template_safe,claude
+"The new bakery near the station makes great croissants. Our vendor sent the revised quote, and it is slightly lower than before. My cousin's wedding is on the 28th, so I will be away that week. Thanks, Office Admin",0,S-extra,template_safe,claude
+"The new interns start next Tuesday, so say hello if you see them. Your appointment at the dental clinic is confirmed for 10:30 am. Your table for four is booked for 8 pm on Saturday. The printer on the third floor is jammed again, so use the one near reception.",0,S-extra,template_safe,claude
+"The printer on the third floor is jammed again, so use the one near reception. Our team won the inter-college cricket final by three wickets. This month we planted forty trees along the lake path. Your table for four is booked for 8 pm on Saturday. Grandpa's birthday party is confirmed for Saturday evening.
+Cheers, Office Admin",0,S-extra,template_safe,claude
+The professor posted the solutions to last week's problem set. Registrations for the 10K run open next week. I have uploaded the meeting notes to the shared folder. The travel request for the Chennai visit has been approved. Your refund will reach your account in five to seven working days. Your appointment at the dental clinic is confirmed for 10:30 am.,0,S-extra,template_safe,claude
+"The quarterly report needs two more charts before it goes out. Our book club is reading a mystery novel set in Goa. Your refund will reach your account in five to seven working days. Warm regards, Rahul",0,S-extra,template_safe,claude
+"The quarterly report needs two more charts before it goes out. Our vendor sent the revised quote, and it is slightly lower than before. Your appointment at the dental clinic is confirmed for 10:30 am. Bus route 7 will run fifteen minutes late tomorrow. The community clean-up drive collected over 200 kilos of plastic. I finally fixed the leaking kitchen tap.",0,S-extra,template_safe,claude
+"The quarterly report needs two more charts before it goes out. Temperatures are expected to drop to 14 degrees this weekend. Our team won the inter-college cricket final by three wickets. The new interns start next Tuesday, so say hello if you see them. The swimming pool reopens after maintenance on Friday. The new bakery near the station makes great croissants.",0,S-extra,template_safe,claude
+The quarterly report needs two more charts before it goes out. Temperatures are expected to drop to 14 degrees this weekend. Your refund will reach your account in five to seven working days.,0,S-extra,template_safe,claude
+The quarterly report needs two more charts before it goes out. We are planning a short trip to Mysore in January. Please send a signed permission slip for the zoo trip. Temperatures are expected to drop to 14 degrees this weekend. Parking will be closed on Monday because of road repairs.,0,S-extra,template_safe,claude
+"The science fair projects are due on the 14th. I hope the train is not delayed again tomorrow morning. Your refund will reach your account in five to seven working days.
+Best, Office Admin",0,S-extra,template_safe,claude
+"The science fair projects are due on the 14th. The farmers market moves indoors during the monsoon. Cheers, Ravi",0,S-extra,template_safe,claude
+The swimming pool reopens after maintenance on Friday. The new bakery near the station makes great croissants.,0,S-extra,template_safe,claude
+"This month we planted forty trees along the lake path. Grandpa's birthday party is confirmed for Saturday evening. Please send a signed permission slip for the zoo trip. Total paid: Rs 1,240 including delivery. Our book club is reading a mystery novel set in Goa. The professor posted the solutions to last week's problem set.",0,S-extra,template_safe,claude
+"This month we planted forty trees along the lake path. I hope the train is not delayed again tomorrow morning. I finally fixed the leaking kitchen tap. It rained heavily all night, so the match was postponed. The electricity bill for November is ready to view. The swimming pool reopens after maintenance on Friday.
+Thanks, Ananya",0,S-extra,template_safe,claude
+"Total paid: Rs 1,240 including delivery. This month we planted forty trees along the lake path.
+Regards, Rahul",0,S-extra,template_safe,claude
+We are planning a short trip to Mysore in January.,0,S-extra,template_safe,claude
+"We are planning a short trip to Mysore in January.
+Thanks a lot, Priya",0,S-extra,template_safe,claude
+"We are planning a short trip to Mysore in January. Temperatures are expected to drop to 14 degrees this weekend. The meeting room booking system is down until noon. Thanks a lot, Dev",0,S-extra,template_safe,claude
+Your gym membership renews on the 3rd of next month. Please send a signed permission slip for the zoo trip. I am working from home tomorrow because the plumber is coming.,0,S-extra,template_safe,claude
+"Your order of two notebooks and a desk lamp has shipped.
+Cheers, Kiran",0,S-extra,template_safe,claude
+"Your order of two notebooks and a desk lamp has shipped.
+Warm regards, Rahul",0,S-extra,template_safe,claude
+"Your order of two notebooks and a desk lamp has shipped. Our book club is reading a mystery novel set in Goa. The new bakery near the station makes great croissants. My cousin's wedding is on the 28th, so I will be away that week. Please send a signed permission slip for the zoo trip.",0,S-extra,template_safe,claude
+"Your order of two notebooks and a desk lamp has shipped. The dog needs his vaccination next month. Thanks a lot, Office Admin",0,S-extra,template_safe,claude
+Your order of two notebooks and a desk lamp has shipped. The travel request for the Chennai visit has been approved.,0,S-extra,template_safe,claude
+"Your refund will reach your account in five to seven working days. Our study group meets in room 204 after the lab. I have uploaded the meeting notes to the shared folder. Temperatures are expected to drop to 14 degrees this weekend. The science fair projects are due on the 14th.
+Warm regards, Ravi",0,S-extra,template_safe,claude
+"Your refund will reach your account in five to seven working days. Regards, Rahul",0,S-extra,template_safe,claude
+"Your refund will reach your account in five to seven working days. Total paid: Rs 1,240 including delivery. Volunteers are needed for the blood donation camp on Sunday. The printer on the third floor is jammed again, so use the one near reception. Please use the side entrance this week while the lobby is being painted. Can we move our one-on-one to Wednesday afternoon?
+Warm regards, Kiran",0,S-extra,template_safe,claude
+Your table for four is booked for 8 pm on Saturday.,0,S-extra,template_safe,claude

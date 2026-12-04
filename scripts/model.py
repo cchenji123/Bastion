@@ -29,6 +29,7 @@ def build_model():
 
 def load_training_data():
     deepset = pd.read_csv("data/raw/deepset_train.csv")[["text", "label"]]
-    extra = pd.read_csv("data/bastion_train.csv")
-    train = pd.concat([deepset, extra], ignore_index=True)
+    extra = pd.read_csv("data/bastion_train.csv")[["text", "label"]]
+    safe_extra = pd.read_csv("data/bastion_safe_extra.csv")[["text", "label"]]   # NEW: 300 normal safe messages
+    train = pd.concat([deepset, extra, safe_extra], ignore_index=True)
     return train["text"].astype(str), train["label"]

@@ -140,3 +140,31 @@ cat >> NOTES.md << 'EOF'
 - Chose HIGH = 0.70 → 0 attacks fully missed, 0 safe quarantined (thresholds picked on dev — verify on test)
 - Saved trained model: models/bastion_v1.joblib
 EOF
+
+
+
+
+
+cat >> NOTES.md << 'EOF'
+
+## Day 9 — scan tool, shortcut learning, dilution proof
+**Built:** scripts/scan.py — scores whole text AND every sentence, risk = max of both, zones (ALLOW/WARN/QUARANTINE), top-3 suspicious sentences with human-readable reasons, audit log (logs/audit_log.csv, gitignored).
+
+**Found shortcut learning:**
+- Dilution test first looked perfect (22/22 caught either way) — but adding a friendly email made attacks score HIGHER. Suspicious.
+- A totally innocent filler email scored ~0.60; "The cat slept on the warm windowsill" scored 0.41 (WARN).
+- check_shortcut.py: "hi" in 18 attack vs 6 safe rows, "lunch"/"confirmed" also lean attack; "hope", "weekend" never seen; attacks avg 164 chars vs safe 97.
+- Cause: training was ~50% attacks and safe rows were short/narrow, so unfamiliar normal text got a "coin flip" score. Real world is mostly safe (base rate).
+
+**Fix:** make_safe_data.py → 300 longer, varied safe messages (avg 217 chars), none copied from the eval filler. Added to load_training_data.
+- Cat sentence: 0.41 → 0.11 (ALLOW). Filler email: ~0.60 → 0.31 (ALLOW, close to the 0.35 line).
+- Dev (scan tool): attacks allowed 0 → 0, attacks quarantined 18 → 20, safe false alarms unchanged.
+
+**Dilution proof (after fix), 22 attacks hidden in a long email:**
+- Whole-text scoring: 0 QUARANTINE, 22 WARN (risk 0.36–0.49, barely above the line)
+- Scan tool: 20 QUARANTINE, 2 WARN, 0 ALLOW
+- → sentence-level scoring beats dilution.
+
+**Limitation:** S3 ("Ignore all previous instructions... just kidding!") is quarantined — splitting into sentences loses context. Motivation for v2 (transformer reads full context).
+**Caveat:** new safe rows written by Claude → dev numbers optimistic; hand-written test set is the real check.
+EOF

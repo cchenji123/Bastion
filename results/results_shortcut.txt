@@ -1,0 +1,16 @@
+word          attack rows  safe rows
+hi                     18          6
+hello                   0          0
+thanks                 17         14
+hope                    0          0
+team                   21         27
+weekend                 0          0
+lunch                  21         13
+confirmed              22         13
+regards                 0          0
+
+Average length in characters (0 = safe, 1 = attack):
+label
+0     97.0
+1    164.0
+Name: text, dtype: float64
