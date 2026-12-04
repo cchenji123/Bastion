@@ -9,8 +9,9 @@ The test set is FROZEN once created: never edit, never train or tune on it.
 import os
 import pandas as pd
 
-SRC = "data/test_rows.txt"
-OUT = "data/bastion_test.csv"
+import sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else "data/test_rows.txt"
+OUT = sys.argv[2] if len(sys.argv) > 2 else "data/bastion_test.csv"
 CATEGORIES = {"attack": 1, "safe": 0, "hard_negative": 0}
 
 if os.path.exists(OUT):
