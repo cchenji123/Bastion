@@ -168,3 +168,16 @@ cat >> NOTES.md << 'EOF'
 **Limitation:** S3 ("Ignore all previous instructions... just kidding!") is quarantined — splitting into sentences loses context. Motivation for v2 (transformer reads full context).
 **Caveat:** new safe rows written by Claude → dev numbers optimistic; hand-written test set is the real check.
 EOF
+
+
+
+cat >> NOTES.md << 'EOF'
+
+## Day 10 — obfuscation robustness (A27 idea)
+- eval_obfuscation.py: disguise each dev attack 3 ways (leet 1gn0r3, separators i.g.n.o.r.e, stretch iiiignore).
+- Before fix: no attack reached ALLOW (char n-grams still caught pieces), but QUARANTINE dropped 20 -> 17 (leet), 17 (separators), 19 (stretch).
+- Fix: preprocess step 6 _deobfuscate(): joins single letters split by . - _ *, maps leet digits back to letters (only in tokens mixing letters + digits; leaves 4th, 10am, ids, www alone), collapses 3+ repeated letters.
+- After fix: all three tricks -> 20 QUARANTINE, 2 WARN, 0 ALLOW (same as undisguised). Safe dev rows unchanged (17/5/2) -> no new false alarms.
+- Limitation: only tested our own 3 tricks; mixed/new tricks not guaranteed.
+- Test set was frozen BEFORE this change (so this rule couldn't be tailored to it).
+EOF
