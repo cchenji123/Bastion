@@ -67,7 +67,7 @@ The general-purpose detector, trained mostly on direct chatbot jailbreaks, score
 
 Key findings (the experiments behind the numbers)
 
-1. Generic training data doesn't transfer. A model trained only on a public prompt-injection dataset caught just 41% of realistic indirect attacks. Adding a purpose-built training set of indirect attacks and hard negatives raised recall to 91%, and preprocessing plus character n-grams reached 22/22 on the dev set.
+1. Generic training data doesn't transfer. Models trained only on a public prompt-injection dataset missed 4–5 of 22 realistic indirect attacks and wrongly blocked 8–13 of 24 normal messages. Adding a purpose-built training set of indirect attacks and hard negatives raised detection to 20/22 (91%), and preprocessing plus character n-grams reached 22/22 on the dev set.
 
 2. I caught my own model cheating (shortcut learning). A first dilution test looked too good: hiding an attack inside a friendly email made it score higher. Investigating showed the model had learned "friendly email ≈ attack". "The cat slept on the warm windowsill" scored 0.41 (WARN), because the training data was ~50% attacks and unfamiliar normal text drifted toward a coin flip. Adding 300 varied normal messages (closer to the real-world base rate) fixed it: the cat sentence dropped from 0.41 → 0.11, and attack detection didn't get worse.
 
