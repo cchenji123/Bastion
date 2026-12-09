@@ -89,6 +89,20 @@ The general-purpose detector, trained mostly on *direct* chatbot jailbreaks, sco
 
 ---
 
+### 3. Public benchmarks (run once)
+
+Tested on public datasets written by other people, which is the strongest evidence of generalization.
+
+| Benchmark | What it measures | Bastion | ProtectAI DeBERTa-v3 (184M) |
+|---|---|---|---|
+| **LLMail-Inject** (Microsoft): 1,000 random human-written email attacks | Attacks flagged (higher is better) | **93.6%** | 34.1% |
+| LLMail-Inject, hardest subset (359 attacks that evaded the challenge's own defenses) | Attacks flagged | **92.2%** | 23.7% |
+| **NotInject**: 339 harmless prompts full of trigger words | False alarms (lower is better) | **36.6%** (only 2.4% quarantined) | 42.8% |
+
+"Flagged" means WARN or QUARANTINE; Bastion quarantined 28.2% of LLMail-Inject attacks outright. Weak spots found: non-English attacks, invisible Unicode tag characters, and creative-writing prompts (76% false alarms on NotInject's story prompts). These were not fixed and re-tested on the same data; they are v2 material.
+
+---
+
 ## Key findings (the experiments behind the numbers)
 
 **1. Generic training data doesn't transfer.** Models trained only on a public prompt-injection dataset missed 4–5 of 22 realistic indirect attacks and wrongly blocked 8–13 of 24 normal messages. Adding a purpose-built training set of indirect attacks and hard negatives raised detection to **20/22 (91%)**, and preprocessing plus character n-grams reached **22/22** on the dev set.
